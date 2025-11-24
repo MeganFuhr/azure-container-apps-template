@@ -77,8 +77,8 @@ Write-Host "`nImages successfully built and pushed to $acrLoginServer" -Foregrou
 
 # Verify images exist
 Write-Host "`nVerifying images in ACR..." -ForegroundColor Cyan
-az acr repository show --name $acrName --repository ${backendImageName}_backend
-az acr repository show --name $acrName --repository ${frontendImageName}_frontend
+az acr repository show --name $acrName --repository ${backendImageName}
+az acr repository show --name $acrName --repository ${frontendImageName}
 
 # Run Terraform to create the rest of the resources
 Write-Host "`nDeploying Container Apps Environment and Applications..." -ForegroundColor Cyan
